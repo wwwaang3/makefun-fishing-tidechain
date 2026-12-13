@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TIDECHAIN — Coastal Fishing &amp; Live-Well Predation</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main id="viewport">
+      <canvas id="sceneCanvas" width="1280" height="720"></canvas>
+
+      <!-- Strict Sky-Only HUD Layer (kept completely above y = 170px, never over water) -->
+      <header id="topSkyBar" class="sky-ribbon">
+        <div id="topBarLeft" class="ribbon-group"></div>
+        <div class="ribbon-group">
+          <div id="topBarRight" class="ribbon-group"></div>
+          <button id="btnAudio" class="sky-btn" title="Toggle Coastal Foley [M]">Audio: On</button>
+        </div>
+      </header>
+
+      <div id="liveWellDock" class="livewell-sky-dock"></div>
+      <section id="fightStrip" class="fight-sky-strip hidden"></section>
+      <section id="biteBanner" class="bite-sky-banner hidden"></section>
+      <div id="castHint" class="cast-sky-hint"></div>
+      <div id="toastBanner" class="toast-sky-banner hidden"></div>
+
+      <!-- Brass Spring-Scale Plaquette & Illuminated Harbor Folio -->
+      <section id="scaleModal" class="modal-backdrop hidden"></section>
+      <section id="harborModal" class="modal-backdrop hidden"></section>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
